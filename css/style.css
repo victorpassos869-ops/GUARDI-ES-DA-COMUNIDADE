@@ -1,0 +1,581 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;0,700;0,800;0,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    scroll-behavior: smooth;
+}
+.topo{
+   width: 100%;
+    position: fixed; 
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    background-color: #958F8B;
+    color: #D8E1E3;
+}
+.navbar{
+    width: 90%; 
+    max-width: 1400px; 
+    height: 100px; 
+    margin: 0 auto; 
+    display: flex;
+    justify-content: space-between; /* Ajustado para melhor controle no desktop */
+    align-items: center; 
+    padding: 0 20px;
+}
+.nav-list{
+    display: flex;
+    list-style: none;
+    gap: 40px; 
+    /* margin: 0 50px; <-- Removido para controle total com flexbox */
+    padding: 0;
+    color: #D8E1E3;
+    
+}
+.nav-link{
+   text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    color: #D8E1E3;
+    
+}
+.brand-container{
+     /* width: 30%; <-- Removido, será usado no media query */
+     height: 150px;
+     
+}
+.login-container{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.btn-login{
+    text-decoration: none;
+    color: #D8E1E3;
+    font-weight: 700;
+    padding: 14px;
+    border-radius: 18px;
+}
+/* Oculta o ícone do menu em telas grandes */
+.menu-icon {
+    display: none;
+}
+
+.hero-section-1{
+    width: 100%;
+    height: 800px;
+    background-image: url(../assets/image/hero-guardião.png);
+    background-size: cover;
+    background-position-x: center; /* Padrão desktop */
+}
+.hero-section-2{
+    width: 100%;
+    height: auto;
+    background-image: url(../assets/image/estrutura-guardião.jpeg);
+    background-size: cover;
+    background-position: center; /* Mantido */
+}
+.hero-container-3{
+    width: 100%;
+    height: 800px;
+    background-image: url(../assets/image/roda\ de\ conversa.jpeg);
+    background-size: cover;
+    background-position: center; /* Mantido */
+}
+.hero-container-4{
+    width: 100%;
+    height: 800px;
+    background-image: url(../assets/image/oarte\ de\ fora.png);
+    background-size: cover;
+    background-position: center; /* Mantido */
+}
+.linear-container-1{
+  display: flex;
+  justify-content: flex-end; 
+  align-items: flex-end;
+  min-height: 800px; 
+  padding-bottom: 150px; 
+  padding-right: 50px;
+    
+}
+.linear-container-2{
+    width: 100%;
+    height: 800px;
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    padding: 18px ; 
+    background: linear-gradient(360deg, #0b0b0bb0, #0b0b0bad, #0b0b0ba8);
+    text-align: center;
+}
+.linear-container-3{
+    width: 100%;
+    height: 800px;
+    
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    
+    padding: 50px 32px; 
+    background: linear-gradient(360deg, #0b0b0bb0, #0b0b0bad, #0b0b0ba8);
+    text-align: center;
+}
+.linear-container-4{
+    width: 100%;
+    height: 800px;
+    
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    
+    padding: 50px 32px; 
+    background: linear-gradient(360deg, #0b0b0bb0, #0b0b0bad, #0b0b0ba8);
+    text-align: center;
+}
+
+.conteudo-descricao-flex {
+    width: 100%;
+    max-width: 1000px; 
+    
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    
+    margin-top: 40px; 
+}
+.texto-hero-container{
+    max-width: 600px; 
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    text-align: center; 
+    gap: 10px;
+    
+}
+
+.hat-hero{
+    color: #fff;
+    font-weight: 700;
+}
+.titulo-hero{
+  
+    color: #fff;
+   font-weight: 700;
+
+}
+.description-hero{
+    color: #fff;
+   font-weight: 700;
+}
+.btn-cta{
+  text-decoration: none;
+  padding: 15px 30px; 
+  border-radius: 30px;
+  font-weight: 800;
+  color: #0b0b0b; 
+  background-color: #D8E1E3; 
+  border: 2px solid #D8E1E3; 
+  opacity: 1;
+  
+ 
+}
+.btn-secondary{
+  text-decoration: none;
+  padding: 15px 30px;
+  border-radius: 30px;
+  font-weight: 800;
+  color: #ffffff; 
+  background-color: #555555; 
+  border: 2px solid #555555;
+  opacity: 1;
+}
+.titulo-sobre{
+    width: 100%;
+    color: #fff;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    padding-left: 0;
+    margin-right: auto;
+    margin-top: 80px; 
+
+}
+.button-hero-containe-1{
+   display: flex;
+    justify-content: center;
+    gap: 20px; 
+    width: 100%;
+    margin-top: 40px;
+}
+.btn-cta:hover {
+    background-color: #ffffff;
+    transform: scale(1.05); 
+}
+.sobre-text-container{
+    color: #fff;
+    padding: 18px;
+    font-weight: 700;
+    text-align: left;
+    width: 45%;
+    margin-right: auto;
+    padding-left: 0;
+    margin-top: 80px; 
+}
+.button-hero-containe-2{
+    width: auto; 
+    margin-right: auto;
+    padding-left: 0;
+    margin-top: 80px; 
+    color: #D8E1E3;
+
+}
+.btn-segundary-2{
+    text-decoration: none;
+    color: #000;
+    font-weight: 700;
+    padding: 14px;
+    background-color: #D8E1E3;
+    border-radius: 18px;
+}
+.texto-segurança-container{
+    width: 100%;
+    color: #fff;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    padding-left: 0;
+    margin-right: auto;
+    margin-top: 80px; 
+}
+.texto-container{
+    color: #fff;
+    padding: 18px;
+    font-weight: 700;
+    text-align: left;
+    width: 45%;
+    margin-right: auto;
+    padding-left: 0;
+    margin-top: 80px; 
+}
+.button-container-3{
+    color: #fff;
+    font-weight: 700;
+    width: 100%; 
+    text-align: left; 
+    margin-top: 20px;
+}
+.button-container-4{
+    color: #fff;
+    font-weight: 700;
+    width: 100%; 
+    text-align: left; 
+    margin-top: 20px;
+}
+.cta-sobre{
+    text-decoration: none;
+    color: #000;
+    font-weight: 700;
+    padding: 14px;
+    background-color: #D8E1E3;
+    border-radius: 18px; 
+}
+.texto-contato-container{
+    color: #fff;
+    font-weight: 700;
+}
+/* Estilo corrigido: texto-container já existe, removi a duplicação*/
+/* .texto-container{
+    color: #fff;
+    font-weight: 700;
+} */
+.cta-sobre-2{
+    text-decoration: none;
+    color: #000;
+    font-weight: 700;
+    padding: 14px;
+    background-color: #D8E1E3;
+    border-radius: 18px;  
+}
+.rodape{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly; /* Centralizado para desktop */
+    background-color: #D8E1E3;
+    padding: 20px 0;
+}
+.rodape img {
+    height: 60px; /* Ajuste para o tamanho da logo no footer */
+    width: auto;
+}
+.nav-list-end{
+    width: 60%;
+    height: 74px;
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+    align-items: center;
+}
+.nav-list-end .nav-link{
+    text-decoration: none;
+    color: #000;
+    font-weight: 700;
+}
+.login-container-5{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+.btn-login-5{
+    text-decoration: none;
+    color: #000;
+    font-weight: 700;
+    padding: 14px;
+    border-radius: 18px
+}
+.btn-cta-5{
+    text-decoration: none;
+    color: #000;
+    font-weight: 700;
+    padding: 14px;
+    border-radius: 18px;
+    background-color: #D8E1E3; /* Adicionado background para ser CTA visual */
+    border: 2px solid #000;
+}
+
+
+/* ------------------------------------------- */
+/* RESPONSIVIDADE - MOBILE           */
+/* ------------------------------------------- */
+
+/* Breakpoint para telas maiores que mobile (por exemplo, tablets e desktops) */
+@media (min-width: 769px) {
+    /* Estilos de Desktop/Tablet */
+    .brand-container {
+        width: 30%; /* Mantém o brand-container em desktop */
+    }
+}
+
+/* Breakpoint para dispositivos Mobile e Telas Menores (até 768px) */
+@media (max-width: 768px) {
+    
+    /* -------------------- HEADER / NAVBAR -------------------- */
+    .navbar {
+        height: 80px; /* Altura menor para mobile */
+    }
+
+    /* Oculta o menu de navegação e o login-container originais no mobile */
+    .nav-list, .login-container {
+        display: none;
+    }
+
+    /* Mostra o ícone do menu hambúrguer */
+    .menu-icon {
+        display: block;
+        cursor: pointer;
+        padding: 10px;
+        z-index: 1001; /* Fica acima do menu */
+    }
+
+    /* Estilos do Menu Mobile (Menu Hambúrguer) */
+    .nav-list.active {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 80px; /* Abaixo do header */
+        right: 0;
+        width: 100%;
+        max-width: 300px;
+        height: calc(100vh - 80px); /* Altura total da viewport menos o header */
+        background-color: #958F8B; 
+        box-shadow: -2px 0 5px rgba(0, 0, 0, 0.5);
+        align-items: flex-start;
+        padding: 20px 30px;
+        gap: 20px;
+        list-style: none;
+        transition: transform 0.3s ease-in-out;
+        transform: translateX(0); /* Estado aberto */
+        z-index: 999;
+    }
+    
+    /* Estado fechado (fora da tela) */
+    .nav-list:not(.active) {
+        transform: translateX(100%);
+    }
+
+    .nav-list .nav-item {
+        width: 100%;
+        padding: 10px 0;
+        border-bottom: 1px solid rgba(216, 225, 227, 0.2);
+    }
+
+    .nav-list .nav-link {
+        font-size: 1.1rem;
+        font-weight: 600;
+    }
+
+    /* Adiciona o botão CTA dentro do menu mobile */
+    .nav-list .btn-cta-mobile {
+        display: block;
+        margin-top: 20px;
+        text-align: center;
+        width: 100%;
+        padding: 10px;
+        border-radius: 18px;
+        font-weight: 700;
+        color: #0b0b0b; 
+        background-color: #D8E1E3; 
+        text-decoration: none;
+    }
+
+    /* -------------------- BRAND CONTAINER -------------------- */
+    .brand-container {
+        height: 80px; /* Altura menor para mobile */
+    }
+    .brand-container img {
+        height: 100%; /* Ajusta a imagem dentro do container */
+        width: auto;
+    }
+
+
+    /* -------------------- SEÇÕES HERO -------------------- */
+    .hero-section-1{
+        height: auto; /* Altura adaptável ao conteúdo */
+        min-height: 500px; /* Altura mínima para mobile */
+        padding-top: 80px; /* Desloca o conteúdo abaixo do header fixo */
+        background-image: url(../assets/image/hero-guardião.png);
+        background-size: cover;
+    }
+    .hero-section-2{
+      height: auto; /* Altura adaptável ao conteúdo */
+      min-height: 500px; /* Altura mínima para mobile */
+      padding-top: 80px; 
+      background-image: url(../assets/image/estrutura-guardião.jpeg);
+      background-size: cover;
+    }
+    .hero-container-3{
+      height: auto; /* Altura adaptável ao conteúdo */
+      min-height: 500px; /* Altura mínima para mobile */
+      padding-top: 80px; 
+      background-image: url(../assets/image/roda\ de\ conversa.jpeg);
+      background-size: cover;
+    }
+    .hero-container-4{
+      
+        background-image: url(../assets/image/oarte\ de\ fora.png);
+        background-size: cover;
+    }
+
+    /* Desloca o background para a esquerda na hero-section-1 */
+    .hero-section-1 {
+        background-position: left center;
+    }
+    
+    /* Ajustes nos containers de texto para mobile */
+    .linear-container-1 {
+        min-height: 500px; 
+        padding-bottom: 50px; 
+        padding-right: 20px;
+        justify-content: center; 
+        align-items: center;
+        text-align: center;
+    }
+    .texto-hero-container{
+        max-width: 90%; 
+        align-items: center; 
+        text-align: center; 
+        padding: 10px;
+    }
+    .titulo-hero {
+        font-size: 1.8rem;
+    }
+    .description-hero {
+        font-size: 0.9rem;
+    }
+    .button-hero-containe-1 {
+        flex-direction: column; /* Botões empilhados */
+        gap: 10px;
+    }
+    .btn-cta, .btn-secondary {
+        width: 80%; /* Largura para botões empilhados */
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    /* Ajustes para linear-container-2, 3 e 4 */
+    .linear-container-2, .linear-container-3, .linear-container-4 {
+        height: auto;
+        min-height: 500px;
+        padding: 50px 20px;
+        justify-content: flex-start; /* Alinha o conteúdo ao topo */
+        padding-top: 100px; 
+    }
+    .titulo-sobre, .texto-segurança-container, .texto-contato-container {
+        text-align: center;
+        font-size: 1.5rem;
+        margin-top: 30px;
+        padding-left: 0;
+        width: 100%;
+        margin-right: 0;
+    }
+    .sobre-text-container, .texto-container {
+        width: 100%;
+        text-align: center;
+        padding: 10px 0;
+        margin-top: 20px;
+        font-size: 1rem;
+    }
+    .button-hero-containe-2, .button-container-3, .button-container-4 {
+        text-align: center; /* Centraliza botões */
+        width: 100%;
+        padding-left: 0;
+        margin-top: 30px;
+    }
+
+    /* -------------------- FOOTER -------------------- */
+    .rodape {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    .nav-list-end {
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+        gap: 10px;
+    }
+    .login-container-5 {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+/* ------------------------------------------- */
+/* Estilos para o Icone Hamburger/X (animação) */
+/* ------------------------------------------- */
+.menu-icon {
+    display: inline-block;
+    cursor: pointer;
+    z-index: 1002;
+}
+
+.bar1, .bar2, .bar3 {
+    width: 35px;
+    height: 5px;
+    background-color: #D8E1E3;
+    margin: 6px 0;
+    transition: 0.4s;
+    border-radius: 2px;
+}
+
+.change .bar1 {
+    transform: translate(0, 11px) rotate(-45deg);
+}
+
+.change .bar2 {opacity: 0;}
+
+.change .bar3 {
+    transform: translate(0, -11px) rotate(45deg);
+}
